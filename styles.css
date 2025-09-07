@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.main{
+    max-width:1170px ;
+    text-align: center;
+    margin: auto;
+    border: 1px solid #ccc;
+}
+
+.main h1{
+    color: red;
+    font-size: 25px;
+}
+
+.bannerSection{
+    max-width: 1280px;
+    display: flex;
+    margin: auto;
+}
+
+.bannerItems{
+
+}
